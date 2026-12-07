@@ -129,8 +129,8 @@ COORDENADAS = {
 # ---------------------------------------------------------------- projeto
 PROJETO = "Projeto Integrador II"
 EQUIPE = "Equipe 2 – Estatística e Análise"
-INSTITUICAO = "Fatec Cotia · Centro Paula Souza"
+INSTITUICAO = "FATEC Cotia | Centro Paula Souza"
 # Complete com os nomes da equipe e o curso (listas vazias não aparecem no painel).
 INTEGRANTES: list[str] = ["Nicolle Ramos Batista"]
-CURSO = ""
+CURSO = "Ciências de Dados"
 ORIENTADOR = ""
