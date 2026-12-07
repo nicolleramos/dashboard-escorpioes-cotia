@@ -42,7 +42,6 @@ def render(ctx: Contexto) -> None:
         if C.CURSO:
             linhas.append(f"Curso: {C.CURSO}")
         linhas.append(f"**{C.EQUIPE}**: tratamento dos dados, cálculo dos indicadores e construção deste painel.")
-        linhas.append("**Equipe 1**: coleta e organização da base de dados.")
         if C.INTEGRANTES:
             linhas.append("Integrantes: " + ", ".join(C.INTEGRANTES) + ".")
         if C.ORIENTADOR:
