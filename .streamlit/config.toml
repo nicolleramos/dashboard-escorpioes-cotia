@@ -1,0 +1,25 @@
+# ARQUIVO GERADO por atualizar_tema.py a partir de config.py.
+# Não edite as cores aqui: mude em config.py e rode  python atualizar_tema.py
+
+[theme]
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#3B6FD8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FC"
+textColor = "#14203A"
+borderColor = "#D9E1F0"
+
+[theme.dark]
+primaryColor = "#3B6FD8"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#141C30"
+textColor = "#E7ECF6"
+borderColor = "#26314D"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
